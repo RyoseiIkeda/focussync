@@ -1,0 +1,21 @@
+src/
+├── components/
+│   ├── layout/
+│   │   ├── Header.tsx       # アプリのヘッダー
+│   │   └── MainLayout.tsx   # 全体のレイアウト枠
+│   ├── features/
+│   │   ├── timer/
+│   │   │   ├── PomodoroTimer.tsx # タイマー本体
+│   │   │   └── TimerControls.tsx # 再生/停止ボタン群
+│   │   └── tasks/
+│   │       ├── TaskList.tsx      # タスク一覧
+│   │       ├── TaskItem.tsx      # 個別のタスク
+│   │       └── TaskInput.tsx     # 新規タスク入力フォーム
+│   └── ui/                  # 汎用コンポーネント (ボタン、入力枠など)
+├── hooks/
+│   ├── useTimer.ts          # タイマーのロジック処理
+│   └── useLocalStorage.ts   # LocalStorageとの同期ロジック
+├── types/
+│   └── index.ts             # 型定義 (Task等)
+├── App.tsx                  # メインコンポーネント
+└── main.tsx                 # エントリーポイント
